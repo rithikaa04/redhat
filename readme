@@ -1,0 +1,29 @@
+# HawkStack – RHCSA & Cloud Solutions (Static Landing Page)
+
+A clean, responsive static landing page built with semantic HTML and scoped CSS. Demonstrates a modern dark-themed design for a Red Hat / cloud-training brand. Ready to deploy to Netlify.
+
+---
+
+## Features
+- Single-file static site (`index.html`) with embedded CSS.
+- Responsive layout (desktop → mobile).
+- Hero, training, certification, services, industries, testimonials, and CTA sections.
+- External image references (Pexels) — no local assets required.
+- Lightweight: no build step, no dependencies.
+
+---
+
+## Prerequisites
+- Any modern web browser.
+- Optional: Git, GitHub account, Netlify account, Node (for Netlify CLI).
+
+---
+
+## Quick start (local)
+1. Clone or copy the project folder to your machine.
+2. Ensure `index.html` is at the project root.
+3. Open locally:
+```bash
+# If you have Python 3
+python -m http.server 8000
+# Then open http://localhost:8000 in your browser
